@@ -1,0 +1,3 @@
+// Sumber foto lokal. Setelah menaruh foto di folder images/, isi sumbernya di sini agar tampil pada keterangan gambar.
+// Contoh: "carding": {sumber:"Nama pemilik foto, lisensi, nama situs", url:"https://alamat-sumber"}
+var FOTO_SUMBER={"blow-room":{sumber:"",url:""},"carding":{sumber:"Mesin carding JWF1213A (Jingwei)",url:""},"drawing":{sumber:"Mesin drawing Rieter",url:""},"roving":{sumber:"Roving frame LMW LF 4280/SX (Lakshmi Machine Works)",url:""},"ring-spinning":{sumber:"Mesin ring spinning Rieter G 38",url:""},"winding":{sumber:"Mesin winding Orion",url:""}};
